@@ -1,0 +1,8 @@
+/target
+/.artifacts
+/dist
+
+# Local working notes (not part of the published project)
+/.claude/
+/AGENTS.md
+/docs/goal.md

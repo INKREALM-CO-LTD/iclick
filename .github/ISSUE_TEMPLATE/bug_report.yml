@@ -1,0 +1,24 @@
+name: แจ้งปัญหา / Bug report
+description: โปรแกรมทำงานไม่ถูกต้อง
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: เกิดอะไรขึ้น และควรเป็นอย่างไร / What happened, what did you expect
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: ทำตามขั้นตอนไหนแล้วเจอ / Steps
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: รุ่นของ iClick และ Windows / Versions
+      placeholder: iClick 0.1.0, Windows 11
+    validations: { required: true }
+  - type: input
+    id: program
+    attributes:
+      label: ใช้กับโปรแกรมหรือเกมอะไร / Program or game

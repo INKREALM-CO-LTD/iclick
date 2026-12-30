@@ -1,0 +1,25 @@
+1 ICON "assets/icon.ico"
+1 24 "app.manifest"
+
+1 VERSIONINFO
+FILEVERSION VERSION_NUMBERS
+PRODUCTVERSION VERSION_NUMBERS
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "INKREALM CO., LTD."
+      VALUE "FileDescription", "iClick"
+      VALUE "FileVersion", VERSION_TEXT
+      VALUE "LegalCopyright", "Copyright (c) 2026 INKREALM CO., LTD. MIT License"
+      VALUE "OriginalFilename", "iClick.exe"
+      VALUE "ProductName", "iClick"
+      VALUE "ProductVersion", VERSION_TEXT
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END

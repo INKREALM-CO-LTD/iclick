@@ -1,0 +1,13 @@
+name: เสนอความสามารถใหม่ / Feature request
+description: สิ่งที่อยากให้ iClick ทำได้
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: ตอนนี้ติดปัญหาอะไร / The problem
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes:
+      label: อยากให้เป็นแบบไหน / Your idea
